@@ -1,0 +1,4 @@
+species,n,graph_estimate_at_4_cm,count_at_most_4_cm,share_at_most_4_cm,median_cm,share_below_median,share_at_most_median
+setosa,50,1.0,50,1.0,1.5,0.48,0.74
+versicolor,50,0.3,16,0.32,4.35,0.5,0.5
+virginica,50,0.0,0,0.0,5.55,0.5,0.5

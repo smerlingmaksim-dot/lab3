@@ -1,0 +1,6 @@
+column,dtype,missing
+sepal_length,float64,0
+sepal_width,float64,0
+petal_length,float64,0
+petal_width,float64,0
+species,string,0
